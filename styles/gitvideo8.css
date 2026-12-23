@@ -69,14 +69,29 @@ animation: 25s in-out infinite;
     100% { color: lawngreen; letter-spacing: 4px; }
 }
 .videlk{color: greenyellow;}  
-main{margin: .6rem;}   
-.mx-auto{
+main{margin: .6rem;}
+#mx-auto{
+height: 7%;
 color: wheat;
 position: absolute; 
 bottom: 0;
 align-items: center;
-justify-content: center;
+justify-content: space-between;
 align-self: stretch;
+font-family: 'DSGoose';
+}
+#mx-auto button{
+animation: 21s anknp infinite;
+width: 14rem;
+margin-left: 2.5rem;
+letter-spacing: 2px;
+}
+@keyframes anknp {
+0% { color: lawngreen; letter-spacing: 2px; }
+25% { color: orange; letter-spacing: 4px; }
+50% { color: blue; letter-spacing: 6px; }
+75% { color: red; letter-spacing: 4px; }
+100% { color: lawngreen; letter-spacing: 2px; }
 }
 #myNav1, #myNav2, #myNav3, #myNav4, #myNav5, #myNav6{
 background-color: rgb(10, 1, 36);
