@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>  <!-- Перетаскивание по полосе (с живым превью) и кэш кадров — повторные наведения на ту же область не запускают seek заново. -->
+  <meta charset="UTF-8">   <!-- drag-скраббинг + кэш кадров -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Плеер Новый</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="colordrip.css"/>
+  <link rel="stylesheet" href="salutnew3.css" />
+  <link rel="stylesheet" href="videoaunew.css">
+  <link rel="icon" type="Images/x-icon" href="gaaicon.ico"/>
+</head>
+<body>
+<div class="lines">
+  <div class="line"></div><div class="line"></div><div class="line"></div>
+  <div class="line"></div><div class="line"></div><div class="line"></div>
+  <div class="line"></div><div class="line"></div><div class="line"></div>
+  <div class="line"></div>
+</div>
+<canvas id="fireworks"></canvas>
+
+<div class="container-fluid text-center"><div class="row"><div class="col-6">
+
+<video id="player" controls preload="metadata" playsinline></video>
+<div class="info" id="status">Видео 1 из 23</div>
+
+<div id="progressBar"></div>
+<div id="countdown">До следующего: --:--</div>
+
+<span class="controls">
+  <button id="prevBtn" type="button">◀ Предыдущее</button>
+  <button id="nextBtn" type="button">Следующее ▶</button>
+  <a href="../index.html" target="_blank" title="Обратно на основную страницу">
+    <button class="btn btn-primary bg-transparent">Обратно</button></a>
+</span>
+
+</div><div class="col-6">
+
+<div class="hint">В английской раскладке:<br>
+  <kbd><</kbd> / <kbd>P</kbd> — предыдущее · <kbd>></kbd> / <kbd>N</kbd> — следующее ·
+  <kbd>Space</kbd> — пауза · <kbd>M</kbd> —  выкл./вкл. звук · <kbd>Home/End</kbd> — в начало
+</div>  
+
+<ul id="playlist"></ul>
+
+</div></div></div>
+
+<script src="videoaunew.js"></script>
+<script src="salutnew3.js"></script>
+
+</body>
+</html>
+

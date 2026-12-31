@@ -83,7 +83,7 @@ font-family: 'DSGoose';
 #mx-auto button{
 animation: 21s anknp infinite;
 width: 14rem;
-margin-left: 2.5rem;
+margin-left: .5rem;
 letter-spacing: 2px;
 }
 @keyframes anknp {
